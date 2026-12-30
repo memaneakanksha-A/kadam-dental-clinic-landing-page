@@ -56,7 +56,13 @@
   gap: 14px;
   padding: 0;
 }
-
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 14px;
+  flex-shrink: 0;
+}
 
 .brand {
   display: flex;
@@ -153,5 +159,20 @@
   .brand-mark {
     width: 40px;
     height: 40px;
+  }
+}
+
+
+.header .brand-logo {
+  width: auto;
+  height: 55px;
+  margin: -14px 0;
+  object-fit: contain;
+}
+
+@media (max-width: 700px) {
+  .header .brand-logo {
+    height: 60px;
+    margin: -10px 0;
   }
 }

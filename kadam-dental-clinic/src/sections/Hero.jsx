@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="container hero-grid">
         <div className="hero-copy">
           <div className="eyebrow">
-            <span className="eyebrow-dot" />
+            {/* <span className="eyebrow-dot" /> */}
             TRUSTED DENTAL CLINIC IN RANJANGAON
           </div>
           <h1>
