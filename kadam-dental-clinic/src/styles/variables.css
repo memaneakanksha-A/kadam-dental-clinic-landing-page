@@ -1,0 +1,21 @@
+:root {
+  --clay-bg: #DFF1F7;
+  --clay-card: #FBFEFF;
+  --clay-text: #17364A;
+  --clay-mint: #A9EAD6;
+  --clay-sky: #B9D9FF;
+  --clay-pink: #FFC9D2;
+  --clay-button: #1F6F8F;
+  --clay-button-text: #FFFFFF;
+
+  --clay-shadow-card: 12px 14px 28px rgba(40, 100, 130, .25), inset 6px 6px 12px rgba(255, 255, 255, .85), inset -8px -8px 16px rgba(40, 100, 130, .14);
+  --clay-shadow-button: 5px 7px 14px rgba(40, 100, 130, .25), inset 3px 3px 7px rgba(255, 255, 255, .35), inset -4px -4px 8px rgba(0, 0, 0, .2);
+
+  --clay-radius-card: 36px;
+  --clay-radius-pill: 999px;
+  --clay-radius-input: 18px;
+  --clay-radius-photo: 28px;
+
+  --clay-focus: 3px solid var(--clay-button);
+  --clay-transition: 220ms ease;
+}

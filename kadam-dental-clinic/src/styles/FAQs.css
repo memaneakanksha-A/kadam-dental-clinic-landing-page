@@ -1,0 +1,116 @@
+.faq-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.faq-copy h2 {
+  font-size: 34px;
+  line-height: 1.15;
+  color: var(--clay-text);
+  margin: 0 0 10px;
+}
+
+.faq-copy p {
+  color: var(--clay-text);
+  font-size: 17px;
+  margin: 0 0 16px;
+}
+
+.faq-image {
+  display: block;
+  width: 100%;
+  max-width: 360px;  
+  height: auto;
+  margin: 16px auto 0;
+  object-fit: contain;
+  filter: drop-shadow(10px 14px 14px rgba(40, 100, 130, 0.25));
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: var(--clay-radius-card);
+  overflow: hidden;
+  box-shadow: var(--clay-shadow-card);
+  background: var(--clay-card);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+}
+
+.faq-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 12px 20px 36px rgba(40, 100, 130, .35), inset 6px 6px 12px rgba(255, 255, 255, .85), inset -8px -8px 16px rgba(40, 100, 130, .14);
+}
+
+.faq-button {
+  width: 100%;
+  text-align: left;
+  padding: 16px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--clay-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--clay-card);
+  border: 0;
+  cursor: pointer;
+  transition: color var(--clay-transition);
+}
+
+.faq-button:focus-visible {
+  outline: var(--clay-focus);
+  outline-offset: 0;
+  background: var(--clay-sky);
+  border-radius: 10px;
+}
+
+.faq-button:hover {
+  color: var(--clay-button);
+}
+
+.faq-chevron {
+  transition: transform var(--clay-transition);
+  flex: 0 0 auto;
+}
+
+.faq-item.active .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-answer-wrap {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.35s ease;
+  padding: 0 20px;
+}
+
+.faq-answer-wrap.open {
+  max-height: 300px;
+  padding: 0 20px 18px;
+}
+
+.faq-answer {
+  margin: 0;
+  font-size: 15px;
+  color: var(--clay-text);
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .faq-image {
+    height: auto;
+    max-width: 280px;
+  }
+}

@@ -1,0 +1,86 @@
+.contact-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 20px 24px;
+  border-radius: var(--clay-radius-card);
+  background: var(--clay-card);
+  box-shadow: var(--clay-shadow-card);
+}
+
+.contact-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--clay-mint);
+  color: var(--clay-button);
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  box-shadow: var(--clay-shadow-card);
+}
+
+.contact-card span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.contact-card b {
+  color: var(--clay-text);
+  font-size: 15px;
+}
+
+.contact-card small {
+  font-size: 14px;
+  color: var(--clay-text);
+}
+
+.contact-card small a {
+  color: var(--clay-button);
+  font-weight: 700;
+}
+
+.contact-card small a:hover {
+  text-decoration: underline;
+}
+
+.contact-directions {
+  width: fit-content;
+  margin-top: 4px;
+}
+
+.contact-form-wrap {
+  margin-top: 0;
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .contact-columns {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .contact-card {
+    padding: 16px 18px;
+  }
+
+  .contact-directions {
+    width: 100%;
+    justify-content: center;
+  }
+}

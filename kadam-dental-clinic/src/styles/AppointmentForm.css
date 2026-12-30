@@ -1,0 +1,112 @@
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--clay-card);
+  padding: 28px 24px;
+  border-radius: var(--clay-radius-card);
+  box-shadow: var(--clay-shadow-card);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--clay-text);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--clay-radius-input);
+  border: 1px solid rgba(40, 100, 130, .2);
+  background: var(--clay-card);
+  color: var(--clay-text);
+  font: inherit;
+  font-size: 15px;
+  box-shadow: var(--clay-shadow-card);
+  transition: border-color var(--clay-transition), box-shadow var(--clay-transition);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: var(--clay-focus);
+  border-color: var(--clay-button);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.form-note {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--clay-text);
+  text-align: center;
+}
+
+.form-note a {
+  color: var(--clay-button);
+  font-weight: 700;
+}
+
+.form-note a:hover {
+  text-decoration: underline;
+}
+
+.form-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  padding: 30px 20px;
+  background: var(--clay-card);
+  border-radius: var(--clay-radius-card);
+  box-shadow: var(--clay-shadow-card);
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--clay-mint);
+  color: var(--clay-button);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--clay-shadow-card);
+}
+
+.form-success h3 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--clay-text);
+}
+
+.form-success p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--clay-text);
+}
+
+@media (max-width: 700px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .appointment-form {
+    padding: 20px 16px;
+  }
+}
