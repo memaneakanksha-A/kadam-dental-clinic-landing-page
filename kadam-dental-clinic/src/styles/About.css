@@ -110,3 +110,22 @@
     font-size: 32px;
   }
 }
+
+/* Explore button: Book Appointment jaisa */
+.about-section .text-link {
+  padding: 15px 26px;
+  border-radius: 999px;
+  background: #1F6F8F;
+  color: #fff;
+  font: 600 15px 'Fredoka', sans-serif;
+  box-shadow: 6px 10px 18px rgba(40, 100, 130, .3),
+    inset 4px 4px 8px rgba(255, 255, 255, .25),
+    inset -5px -5px 10px rgba(0, 0, 0, .2);
+  transition: transform .25s, background .25s;
+}
+
+.about-section .text-link:hover {
+  background: #185a75;
+  color: #fff;
+  transform: translateY(-3px);
+}
