@@ -7,14 +7,18 @@
 
 .about-image-wrap {
   position: relative;
+  width: 100%;
+  max-width: 500px;
+  justify-self: center;
 }
 
 .about-image-wrap img {
+  display: block;
   width: 100%;
-  height: auto;
+  height: 360px;
+  object-fit: cover;
   border-radius: var(--clay-radius-card);
   box-shadow: var(--clay-shadow-card);
-  display: block;
 }
 
 .image-note {

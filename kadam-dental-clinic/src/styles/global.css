@@ -103,3 +103,39 @@ html.fade-ready .section.is-visible {
     transition: none;
   }
 }
+
+
+
+#root .container:not(.nav) {
+  width: 100%;
+  max-width: 1360px !important;
+  margin-inline: auto;
+  padding-inline: 72px !important;   /* side gap: isko badhao ya ghatao */
+  box-sizing: border-box;
+}
+
+#root .header {
+  width: calc(100% - 144px);         /* padding ka double */
+  max-width: 1216px;                 /* 1360 - 144 */
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  #root .container:not(.nav) {
+    padding-inline: 32px !important;
+  }
+
+  #root .header {
+    width: calc(100% - 64px);
+  }
+}
+
+@media (max-width: 700px) {
+  #root .container:not(.nav) {
+    padding-inline: 20px !important;
+  }
+
+  #root .header {
+    width: calc(100% - 32px);
+  }
+}

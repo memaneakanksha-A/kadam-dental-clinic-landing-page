@@ -2,6 +2,7 @@ import React from 'react';
 import { CalendarCheck, Phone, ShieldCheck, HeartHandshake, Smile } from 'lucide-react';
 import Button from '../components/Button';
 import { WHATSAPP_URL, PHONE, PHONE_DISPLAY } from '../data/contact';
+import { treatments } from '../data/treatments';
 
 export default function Hero() {
   return (
@@ -64,17 +65,17 @@ export default function Hero() {
           </div>
         </div>
       </div>
-      <div className="hero-bottom">
-        <div className="container hero-bottom-inner">
-          <span>GENERAL DENTISTRY</span>
-          <i />
-          <span>RESTORATIVE CARE</span>
-          <i />
-          <span>COSMETIC DENTISTRY</span>
-          <i />
-          <span>ORTHODONTICS</span>
-        </div>
-      </div>
+<div className="service-strip">
+  <div className="strip-track">
+    {[0, 1].map((copy) => (
+      <ul className="strip-group" key={copy} aria-hidden={copy === 1 || undefined}>
+        {treatments.map((item) => (
+          <li key={item.id}>{item.title}</li>
+        ))}
+      </ul>
+    ))}
+  </div>
+</div>
     </section>
   );
 }

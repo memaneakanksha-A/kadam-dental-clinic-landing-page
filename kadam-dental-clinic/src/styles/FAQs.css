@@ -114,3 +114,28 @@
     max-width: 280px;
   }
 }
+
+/* FAQ text clear */
+.faq-section .faq-item,
+.faq-section .faq-item:hover {
+  transform: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.faq-section .faq-copy p,
+.faq-section .faq-button,
+.faq-section .faq-answer {
+  color: #111827;
+}
+
+.faq-section .faq-button {
+  font-size: 16px;
+}
+
+.faq-section .faq-answer {
+  font-weight: 500;
+}
+
+.faq-section .faq-button:hover {
+  color: #14506a;
+}

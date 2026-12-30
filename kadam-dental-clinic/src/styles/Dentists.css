@@ -95,3 +95,23 @@
     height: clamp(200px, 36vh, 280px);
   }
 }
+
+
+/* Section heading ka gap kam */
+.doctors-section .section-heading {
+  gap: 0;
+}
+
+.doctors-section .section-heading .eyebrow {
+  justify-content: center;
+  margin: 0 0 6px;
+}
+
+.doctors-section .section-heading h2 {
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+.doctors-section .section-heading p {
+  margin: 0 0 32px;
+}

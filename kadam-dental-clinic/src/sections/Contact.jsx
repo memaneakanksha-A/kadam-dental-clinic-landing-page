@@ -1,15 +1,14 @@
 import React from 'react';
 import { MapPin } from 'lucide-react';
 import Button from '../components/Button';
-import AppointmentForm from '../components/AppointmentForm';
 import { contactCards, MAPS_URL } from '../data/contact';
 
 export default function Contact() {
   return (
     <section className="section contact-section" id="contact">
       <div className="container">
-        <div className="section-heading">
-          <div className="eyebrow">FIND OUR CLINIC</div>
+<div className="section-heading centered">
+            <div className="eyebrow">FIND OUR CLINIC</div>
           <h2>Visit us in <em>Ranjangaon.</em></h2>
           <p>We look forward to helping you take care of your oral health.</p>
         </div>
@@ -55,9 +54,15 @@ export default function Contact() {
             </Button>
           </div>
 
-          <div className="contact-form-wrap">
-            <AppointmentForm />
-          </div>
+<div className="contact-map clay-card">
+  <iframe
+    title="Kadam Dental Clinic location"
+    src="https://www.google.com/maps?q=Kadam+Dental+Clinic,+Ranjangaon,+Pune,+Maharashtra&z=16&output=embed"
+    loading="lazy"
+    referrerPolicy="no-referrer-when-downgrade"
+    allowFullScreen
+  />
+</div>
         </div>
       </div>
     </section>

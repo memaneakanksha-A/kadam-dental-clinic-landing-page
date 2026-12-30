@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Menu, X, Phone, MapPin, Clock, Smile, ArrowUpRight } from 'lucide-react';
+import { Menu, X, Phone, PhoneCall, MapPin, Clock, ArrowUpRight } from 'lucide-react';
 import MobileMenu from './MobileMenu';
 import Button from './Button';
 import { WHATSAPP_URL, PHONE, PHONE_DISPLAY } from '../data/contact';
@@ -70,6 +70,11 @@ export default function Header() {
               Book Appointment <ArrowUpRight size={15} />
             </Button>
           </nav>
+        <a className="header-call" href={`tel:${PHONE}`} aria-label={`Call ${PHONE_DISPLAY}`}>
+  <span className="header-call-icon">
+    <PhoneCall size={18} />
+  </span>
+</a>
           <MobileMenu isOpen={menuOpen} onClose={closeMenu} />
         </div>
       </header>

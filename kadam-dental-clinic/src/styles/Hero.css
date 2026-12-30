@@ -313,3 +313,132 @@
     font-size: 27px;
   }
 }
+
+@media (max-width: 700px) {
+  .hero {
+    padding: 40px 0 24px;
+  }
+  .hero .container {
+    padding: 0 16px;
+  }
+  .hero-photo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 12px;
+    max-width: 100%;
+  }
+  .hero-photo img {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+  .floating-card,
+  .hero-stamp {
+    position: static;
+    max-width: none;
+    width: 100%;
+    align-self: stretch;
+  }
+  .hero-stamp {
+    border-radius: 16px;
+  }
+  .hero-bottom-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+    text-align: center;
+    justify-items: center;
+  }
+  .hero-bottom-inner i {
+    display: none;
+  }
+  .hero-bottom-inner span {
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-photo {
+    grid-template-columns: 1fr;
+  }
+}
+.service-strip {
+  position: relative;
+  width: 100%;
+  margin-top: 40px;
+  overflow: hidden;
+  background: #1F6F8F;
+  box-shadow: inset 0 4px 8px rgba(255, 255, 255, .25),
+    inset 0 -5px 10px rgba(0, 0, 0, .2);
+}
+
+.strip-track {
+  display: flex;
+  width: max-content;
+  animation: strip-scroll 40s linear infinite;
+}
+
+.service-strip:hover .strip-track {
+  animation-play-state: paused;
+}
+
+.strip-group {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.strip-group li {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 18px 0 18px 28px;
+  white-space: nowrap;
+  color: #fff;
+  font: 600 16px 'Fredoka', sans-serif;
+}
+
+.strip-group li::after {
+  content: '✦';
+  color: #A9EAD6;
+}
+
+@keyframes strip-scroll {
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strip-track { width: auto; animation: none; }
+  .strip-group { flex-wrap: wrap; justify-content: center; }
+  .strip-group[aria-hidden] { display: none; }
+}
+
+/* Hero text ko dark aur clear banane ke liye */
+.hero {
+  --clay-text: #111827;
+}
+
+.hero-desc {
+  font-weight: 500;
+}
+
+.hero-proof small {
+  display: block;
+  font-size: 13px;
+  color: #374151;
+}
+
+.floating-card b {
+  font-size: 13px;
+}
+
+.floating-card small {
+  font-size: 11px;
+  color: #374151;
+}
+
+.hero-stamp {
+  font-size: 11px;
+  color: #14506a;
+}
