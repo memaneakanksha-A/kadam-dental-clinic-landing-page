@@ -1,0 +1,20 @@
+# robots.txt for Kadam Dental Clinic
+
+User-agent: *
+Allow: /
+
+# Block only private, admin, or internal routes if they are added later.
+# Disallow: /admin/
+# Disallow: /private/
+
+# Important public resources must remain crawlable (CSS, JS, images).
+Allow: /assets/
+Allow: /images/
+Allow: /*.js
+Allow: /*.css
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.svg
+
+Sitemap: https://kadamdentalclinic.com/sitemap.xml

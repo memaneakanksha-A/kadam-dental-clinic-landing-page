@@ -1,0 +1,6 @@
+Contact: mailto:security@example.com
+Expires: 2027-12-31T23:59:59.000Z
+Canonical: https://kadamdentalclinic.com/.well-known/security.txt
+Policy: https://kadamdentalclinic.com/security-policy
+Preferred-Languages: en
+Notes: Please report security vulnerabilities to the contact above. Replace the placeholder email and URLs with the clinic's real security contact before launch.

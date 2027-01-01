@@ -1,0 +1,28 @@
+# humans.txt — Kadam Dental Clinic
+
+Site: https://kadamdentalclinic.com/
+
+## Organisation
+Kadam Dental Clinic
+Ranjangaon, Pune, Maharashtra, India
+
+## Team
+Owner / developer: [not provided]
+Content team: [not provided]
+Security contact: [not provided]
+
+## Technology
+- Front-end: React 18 with Vite
+- Hosting: Firebase Hosting
+- Styling: Custom CSS (claymorphism theme)
+- Icons: lucide-react
+- Fonts: Fredoka, Nunito (Google Fonts)
+- Images: Unsplash (stock) and local clinic images
+
+## Credits
+Design and front-end built as a single-page React + Vite landing page.
+Any individual contributors: [not provided]
+
+## Contact
+Email: [not provided]
+Phone: +91 92841 21503

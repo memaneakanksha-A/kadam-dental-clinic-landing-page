@@ -32,7 +32,7 @@ Search the project for these values and verify/update them:
 - `+919284121503` – clinic phone number
 - `Pune Road, Above Saraswat Bank Nagar...` – clinic address
 - `9:00 AM – 9:00 PM` – opening hours
-- `https://www.yourdomain.com/` – canonical domain in `index.html`
+- `https://kadamdentalclinic.com/` – canonical domain in `index.html`
 - Sample doctor portraits – replace with actual Dr. Prajakta Kadam and Dr. Swapnil Kadam photographs.
 - Clinic interior photos – replace stock photos with genuine clinic photographs.
 - Confirm all listed treatments are currently provided by the clinic.

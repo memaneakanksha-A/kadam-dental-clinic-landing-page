@@ -1,0 +1,61 @@
+# Kadam Dental Clinic — Full Text Representation
+
+## Business information
+
+- Business name: Kadam Dental Clinic
+- Website: https://kadamdentalclinic.com/
+- Description: A dental care centre in Ranjangaon, Pune, offering general, restorative, cosmetic, and orthodontic dental care for children, adults, and families.
+- Address: Kadam Dental Clinic, Kataria Complex, Pune - Nagar Road, near Saraswat Bank, above Mauli Medical, Ranjangaon, Maharashtra 412209.
+- Phone: +91 92841 21503
+- WhatsApp: https://wa.me/919284121503
+- Hours: Monday to Sunday, 9:00 AM – 9:00 PM.
+- Booking: Call or WhatsApp to enquire about appointment availability. No online appointment database is connected.
+
+## Services
+
+1. Dental Consultation — check-ups, diagnosis, and personalised treatment planning.
+2. Root Canal Treatment — addresses infection or damage inside a tooth to help preserve it.
+3. Cleaning & Scaling — removes plaque and tartar and supports gum health.
+4. Fillings & Restoration — restorative care for cavities and damaged teeth.
+5. Tooth Extraction — professional tooth removal when clinically necessary.
+6. Crowns & Bridges — restorative options for damaged or missing teeth.
+7. Dentures & RPD — tooth-replacement options planned around individual needs.
+8. Teeth Whitening — cosmetic options to improve the appearance of the smile.
+9. Children's Dental Care — age-appropriate check-ups and treatment for children.
+10. Orthodontic Treatment — assessment of teeth alignment and bite-related concerns.
+11. Dental X-Ray — imaging to support diagnosis and treatment planning.
+12. Gum & Periodontal Care — evaluation and treatment of gum-related conditions.
+
+## Dentists
+
+- Dr. Prajakta Kadam — BDS, Dental Surgeon. General dentistry, preventive care, and restorative treatments.
+- Dr. Swapnil Kadam — MDS, Orthodontist. Orthodontic assessment and care for teeth alignment and bite-related concerns.
+
+## FAQs
+
+- Where is Kadam Dental Clinic located? Kataria Complex, Pune - Nagar Road, near Saraswat Bank, above Mauli Medical, Ranjangaon, Maharashtra 412209.
+- Which dentists are available? Dr. Prajakta Kadam (BDS) provides general dental care; Dr. Swapnil Kadam (MDS – Orthodontics) provides orthodontic assessment and care.
+- Does the clinic provide root canal treatment? Yes. The dentist examines the tooth and recommends a suitable treatment plan.
+- Does the clinic treat children? Yes, with dental check-ups and age-appropriate care for children.
+- How can I book an appointment? Call the clinic or send a WhatsApp message to enquire about availability.
+- What dental treatments are available? Consultations, root canal treatment, cleaning and scaling, fillings, extraction, crowns, dentures, teeth whitening, orthodontics, dental X-rays, and gum care.
+
+## Important pages
+
+- Home: https://kadamdentalclinic.com/
+- About: https://kadamdentalclinic.com/#about
+- Our Dentists: https://kadamdentalclinic.com/#doctors
+- Treatments: https://kadamdentalclinic.com/#services
+- FAQs: https://kadamdentalclinic.com/#faq
+- Contact: https://kadamdentalclinic.com/#contact
+
+## Internal links
+
+- Phone: tel:+919284121503
+- WhatsApp: https://wa.me/919284121503
+- Location map: https://www.google.com/maps/search/?api=1&query=Kadam+Dental+Clinic+Ranjangaon+Pune
+
+## Notes
+
+- This is a front-end single-page site. There are no blog posts, service detail pages, or admin sections.
+- Contact email and a real security contact are not provided.
